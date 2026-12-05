@@ -1,0 +1,14 @@
+{
+  "name": "office-metadata-scrub",
+  "version": "0.1.0",
+  "description": "Find and remove hidden metadata in Word, PowerPoint, Excel and PDF files: authors, company, template paths, dates, comment authors, picture EXIF, PDF Info and XMP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eddocu (https://eddocu.com)",
+  "bin": { "office-metadata-scrub": "bin/office-metadata-scrub.js" },
+  "exports": { ".": "./src/index.js", "./office": "./src/office.js", "./pdf": "./src/pdf.js", "./zip": "./src/zip.js", "./image": "./src/image.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=22.13" },
+  "scripts": { "test": "node --test test/", "fixtures": "node test/make-fixtures.js" },
+  "keywords": ["docx", "pptx", "xlsx", "pdf", "metadata", "privacy", "exif", "scrub", "ci"]
+}
