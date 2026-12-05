@@ -44,9 +44,21 @@ settings.
 Office XML is edited in place with narrow patterns, never re-serialised, so everything else in the file stays
 byte for byte as it was. The zip is rewritten with every date set to 1980-01-01 and no comment.
 
+## Install
+
+With Homebrew (macOS and Linux; it brings Node along):
+
+```sh
+brew install yeargun/tap/office-metadata-scrub
+office-metadata-scrub --help
+```
+
+Or without installing, with Node 22.13 or later: `npx github:eddocu/office-metadata-scrub --help` (it is not on the npm
+registry yet, so `npx` runs it straight from this repository).
+
 ## Use
 
-It is not on npm yet; run it from a clone (Node 22.13 or later, no dependencies to install):
+The examples use a clone (`node bin/office-metadata-scrub.js`); with Homebrew, type `office-metadata-scrub` instead.
 
 ```sh
 git clone https://github.com/eddocu/office-metadata-scrub && cd office-metadata-scrub
