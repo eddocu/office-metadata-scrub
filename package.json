@@ -9,6 +9,6 @@
   "exports": { ".": "./src/index.js", "./office": "./src/office.js", "./pdf": "./src/pdf.js", "./zip": "./src/zip.js", "./image": "./src/image.js" },
   "files": ["bin", "src"],
   "engines": { "node": ">=22.13" },
-  "scripts": { "test": "node --test test/", "fixtures": "node test/make-fixtures.js" },
+  "scripts": { "test": "node --test test/*.test.js", "fixtures": "node test/make-fixtures.js" },
   "keywords": ["docx", "pptx", "xlsx", "pdf", "metadata", "privacy", "exif", "scrub", "ci"]
 }
